@@ -107,11 +107,8 @@ The sections below specify component properties that can be populated from metad
 #### Chart Builder
 
 - chart and map data
-
 - X and Y axis titles 
-
 - units of measurement 
-
 - choropleth map GeoJson 
 
   
