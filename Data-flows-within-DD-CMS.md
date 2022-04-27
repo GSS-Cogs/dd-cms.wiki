@@ -53,7 +53,7 @@ Data formats and standards used in the IDS ecosystem and DD-CMS are listed below
 ### [SPARQL](https://www.w3.org/TR/rdf-sparql-query/)
 
 - SPARQL is (for DD-CMS purposes) a query language that can used to return data from SPARQL endpoints /  triplestores
-- 
+
 
 ### **Data sources**
 
