@@ -29,7 +29,7 @@ Data formats and standards used in the IDS ecosystem and DD-CMS are listed below
 
 ### [IRI, URI, URL and URNs](https://devblast.com/b/url-uri-iri-urn)
 
-- We use URLs for RDF identifiers as they are discoverable (e.g. a person or code may `curl` the URL to discover the underlying resource ) 
+- IRI and its subsets can all be used as RDF identifiers. We use URLs as they are discoverable (e.g. a person or code may `curl` the URL to discover the underlying resource ) 
 
 ### [TidyData](https://cran.r-project.org/web/packages/tidyr/vignettes/tidy-data.html)
 
