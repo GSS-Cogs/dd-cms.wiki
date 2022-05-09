@@ -1,6 +1,6 @@
 | Feature              | Description | Implemented by               |
 | -------------------- | ----------- | ---------------------------- |
-| OAuth Authentication |             | `volto-authomatic add-on`    |
+| OAuth Authentication |             | `volto-authomatic` add-on    |
 | Authorisation        |             |                              |
 | Page header          |             | `volto-govuk-theme` add-on   |
 | Text block           |             |                              |
