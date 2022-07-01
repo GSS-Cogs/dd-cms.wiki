@@ -477,3 +477,25 @@ WHERE {
 }
 ```
 
+#### Per capita water consumption in England, 2001 to 2020
+
+```
+            PREFIX qb: <http://purl.org/linked-data/cube#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX scovo: <http://purl.org/NET/scovo#>
+            PREFIX sdmxa: <http://purl.org/linked-data/sdmx/2009/attribute#>
+            PREFIX meas: <http://gss-data.org.uk/def/measure/>
+            PREFIX data: <http://gss-data.org.uk/data/gss_data/climate-change/defra-e8-efficient-use-of-water#>
+            PREFIX dim: <http://gss-data.org.uk/data/gss_data/climate-change/defra-e8-efficient-use-of-water#dimension/>
+            
+            SELECT ?type ?date ?value ?measuretype
+            WHERE {
+                ?obs qb:dataSet data:dataset ;
+                    qb:measureType  [ rdfs:label ?type ] ;
+                    dim:period [ rdfs:label ?date ] ; 
+                    meas:water-consumption ?value;
+                    sdmxa:unitMeasure [ rdfs:label ?measuretype ] ;
+            }
+            
+            ORDER BY  ?date
+```
