@@ -4,7 +4,9 @@
 
 **Title:[ **Greenhouse gas emissions by industry, UK, 2020 (million tonnes of carbon dioxide equivalent)**](https://beta.climate-change.data.gov.uk/emissions#chart-container-ons-emissions-by-industry-2020)**
 
-**Dataset title: **Atmospheric emissions: greenhouse gases by industry and gas 1990 - 2020**Spraql Endpoint: https://beta.gss-data.org.uk/tools/sparql
+**Dataset title: **Atmospheric emissions: greenhouse gases by industry and gas 1990 - 2020**
+
+Spraql Endpoint: https://beta.gss-data.org.uk/tools/sparql
 
 ```
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
@@ -39,5 +41,4 @@ WHERE {
  
 ORDER BY DESC (?emissionsThousand)
 ```
-
 
