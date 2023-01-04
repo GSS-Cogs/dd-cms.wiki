@@ -14,12 +14,15 @@ Before the code can be merged there are two quality assurance (QA) steps:
 - Jenkins must pass the BDD and Unit tests on the branch
 - The code and behaviour must be reviewed by developers.
 
-Additionally designer or product owner may review the feature.
+Additionally the designer and/or product owner may review the feature.
 
 When the feature has passed QA the developer(s) can then merge the feature onto main.
 
 Once the feature branch has been merged onto main the CMS will be built and deployed into the staging environment(s).
 
+## CMS Releases
+
+When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags)of the CMS is created Jenkins will deploy the release to the production environment(s).  
 
 ## Chart Builder
 
