@@ -39,10 +39,13 @@ Prior to creating the release of the library branch then we need first to merge 
 
 There are no automated build or deployment steps invoked when merging features onto main or releasing chart builder. 
 
-Instead, a reference to the required chart builder version is configured in the `mrs.developer.json` configuration file in the root of the Volto source code. Here the value for the `tag` property should be updated to the required version of Chart Builder. This code change is then committed to the `dd-cms` repo prior to the CMS release process outlined above. 
-
+Instead, a reference to the required chart builder version is configured in the `mrs.developer.json` configuration file in the root of the Volto source code. 
 
 `  "chart-builder": {`
     `"url": "https://github.com/GSS-Cogs/chart-builder/",`
     `"tag": "v0.9.5"`
   `}`
+
+Here the value for the `tag` property should be updated to the required version of Chart Builder. This code change is then committed to the `dd-cms` repo prior to the CMS release process outlined above. 
+
+
