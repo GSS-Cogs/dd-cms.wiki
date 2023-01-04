@@ -3,7 +3,7 @@
 This section of the wiki gives a high level explanation of the CI-CD pipeline for DD-CMS.
 
 
-## Feature development
+## CMS feature development
 
 New features or bug fixes are developed on branches of [main](https://github.com/GSS-Cogs/dd-cms)
 
@@ -24,11 +24,25 @@ Once the feature branch has been merged onto main the CMS will be built and depl
 
 When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags)of the CMS is created Jenkins will deploy the release to the production environment(s).  
 
-## Chart Builder
+## Chart Builder feature development
 
-The Chart Builder add-on for Volto is not managed by the CI-CD pipeline. 
+The Chart Builder add-on for Volto is not managed by the CI-CD pipeline. However we use a standard git workflow of creating feature branches, review, approval and merge on to main. 
+
+
+## Chart Builder releases
 
 Releases of Chart Builder are created in its [repo](https://github.com/GSS-Cogs/chart-builder/tags).
 
-For DD-CMS to reference a particular release of Chart Builder 
+We release the `library` branch of Chart Builder rather than `main`. The library branch has its dependencies configured to avoid clashes with Volto dependencies. 
 
+Prior to creating the release of the library branch then we need first to merge `main` into `library`.
+
+There are no automated build or deployment steps invoked when merging features onto main or releasing chart builder. 
+
+Instead, a reference to the required chart builder version is configured in the `mrs.developer.json` configuration file in the root of the Volto source code. Here the value for the `tag` property should be updated to the required version of Chart Builder. This code change is then committed to the `dd-cms` repo prior to the CMS release process outlined above. 
+
+
+`  "chart-builder": {`
+    `"url": "https://github.com/GSS-Cogs/chart-builder/",`
+    `"tag": "v0.9.5"`
+  `}`
