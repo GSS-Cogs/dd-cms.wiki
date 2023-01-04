@@ -7,16 +7,16 @@ This section of the wiki gives a high level explanation of the CI-CD pipeline fo
 
 New features or bug fixes are developed on branches of [main](https://github.com/GSS-Cogs/dd-cms)
 
-When features are completed the developer(s) create a pull request (PR) for the feature to be merged onto main.
+When features are completed the developer create a pull request (PR) for the feature to be merged onto main.
 
 Before the code can be merged there are two quality assurance (QA) steps:
 
-- Jenkins must pass the BDD and Unit tests on the branch
-- The code and behaviour must be reviewed by developers.
+- Jenkins automatically runs the BDD and Unit tests on the branch
+- The code and behaviour of the feature must be reviewed and approved (usually by other developers on the team)
 
-Additionally the designer and/or product owner may review the feature.
+Additionally the UI/UX designer and/or product owner may review the feature.
 
-When the feature has passed QA the developer(s) can then merge the feature onto main.
+When the feature has passed QA the developer can then merge the feature onto main.
 
 Once the feature branch has been merged onto main the CMS will be built and deployed into the staging environment(s).
 
