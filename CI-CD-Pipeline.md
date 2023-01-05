@@ -22,9 +22,11 @@ Once the feature branch has been merged onto main the CMS will be built and depl
 
 ## CMS Releases
 
-When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags) of the CMS is created Google Cloud Build will automatically deploy the release to the **production** environment.
+When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags) of the CMS is created Google Cloud Build will automatically new **release** images for plone and volto.
 
-When a commit is made to the CMS repo Google Cloud Build will automatically deploy the latest version of the code base to the **staging** environment.
+When a commit is made to the CMS repo Google Cloud Build will automatically build new **staging** images for plone and volto.
+
+Both build jobs also update the corresponding kubernetes [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) resource (for both plone and volto) in their respective clusters. The "reloader" service running in the clusters then update the plone and volto pods (servers) to use the new image.
 
 ## Chart Builder feature development
 
