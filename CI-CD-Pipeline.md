@@ -41,11 +41,8 @@ There are no automated build or deployment steps invoked when merging features o
 
 Instead, a reference to the required chart builder version is configured in the `mrs.developer.json` configuration file in the root of the Volto source code. 
 
-`  "chart-builder": {`
-    `"url": "https://github.com/GSS-Cogs/chart-builder/",`
-    `"tag": "vx.x.x"`
-  `}`
-
 Here the value for the `tag` property should be updated to the required version of Chart Builder. This code change is then committed to the `dd-cms` repo prior to the CMS release process outlined above. 
+
+
 
 
