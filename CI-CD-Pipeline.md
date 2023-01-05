@@ -31,7 +31,7 @@ The Chart Builder add-on for Volto is not managed by the CI-CD pipeline. However
 
 ## Chart Builder releases
 
-Releases of Chart Builder are created in its [repo](https://github.com/GSS-Cogs/chart-builder/tags).
+Chart Builder is released by creating a [tagged release](https://github.com/GSS-Cogs/chart-builder/tags).
 
 We release the `library` branch of Chart Builder rather than `main`. The library branch has its dependencies configured to avoid clashes with Volto dependencies. 
 
