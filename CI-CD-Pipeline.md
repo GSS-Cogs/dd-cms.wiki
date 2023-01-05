@@ -22,7 +22,7 @@ Once the feature branch has been merged onto main the CMS will be built and depl
 
 ## CMS Releases
 
-When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags) of the CMS is created GCP will automatically deploy the release to the production environment(s).  
+When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags) of the CMS is created Google Cloud Build will automatically deploy the release to the production environment(s).  
 
 ## Chart Builder feature development
 
