@@ -43,7 +43,7 @@ Instead, a reference to the required chart builder version is configured in the 
 
 `  "chart-builder": {`
     `"url": "https://github.com/GSS-Cogs/chart-builder/",`
-    `"tag": "v0.9.5"`
+    `"tag": "vx.x.x"`
   `}`
 
 Here the value for the `tag` property should be updated to the required version of Chart Builder. This code change is then committed to the `dd-cms` repo prior to the CMS release process outlined above. 
