@@ -4,7 +4,7 @@
 
 Our target for performance of the site is for the majority of pages to have lighthouse performance scores of 85 or above. For pages containing choropleth maps (which are data heavy because of the GeoJson boundary shapes) lighthouse performance scores of 70 or above.  We also aim for pages to meet the 'Good' classification as specified in the [Google PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about) and shown in the table below.
 
-| Good                | Needs Improvement | Poor             |             |
+|                 | Good |         Needs Improvement     |          Poor   |
 | :------------------ | :---------------- | :--------------- | ----------- |
 | FCP                 | [0, 1800ms]       | (1800ms, 3000ms] | over 3000ms |
 | FID                 | [0, 100ms]        | (100ms, 300ms]   | over 300ms  |
