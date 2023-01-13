@@ -64,7 +64,7 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 | Caching with NGINX                                           | TBC                                                          |
 | Caching in Plone                                             | We enabled caching in the Plone control panel and this gave no noticable change in scores. |
 | Split the Plotly.Js bundle into basic and geo bundles        | TBC - Implemented in issue [#138](https://app.zenhub.com/workspaces/cogs-dd-cms-61e83b63053eb70011d37b4f/issues/gh/gss-cogs/chart-builder/138) |
-| Implement site-wide properties and optimisations to how they are loaded. |                                                              |
+| Implement site-wide properties and optimisations to how they are loaded. | TBC                                                             |
 |                                                              |                                                              |
 
 
