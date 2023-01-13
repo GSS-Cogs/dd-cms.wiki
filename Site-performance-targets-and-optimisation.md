@@ -69,6 +69,16 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 
 
 
+**Lighthouse performance scores after applying optimisations for some key pages of the site:**
+
+| Page                                 | Lighthouse performance score |
+| ------------------------------------ | ---------------------------- |
+| Landing page                         | 85                           |
+| Cookies page                         | 91                           |
+| Climate and weather dashboard        | 66                           |
+| The UK's climate is changing article | 65                           |
+| Articles landing page                | 68                           |
+
 
 
 
