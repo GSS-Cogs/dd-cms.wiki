@@ -20,6 +20,9 @@ When the feature has passed QA the developer can then merge the feature onto mai
 
 Once the feature branch has been merged onto main the CMS will be built and deployed into the staging environment(s).
 
+## User Acceptance Testing step?
+
+
 ## CMS Releases
 
 When a [tagged release](https://github.com/GSS-Cogs/dd-cms/tags) of the CMS is created Google Cloud Build will automatically new **release** images for plone and volto.
