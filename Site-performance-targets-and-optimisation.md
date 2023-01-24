@@ -17,7 +17,7 @@ Our target for performance of the site is for the majority of pages to have ligh
 
 In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-dd-cms-61e83b63053eb70011d37b4f/issues/gh/gss-cogs/dd-cms/638) to measure the current performance of the site and establish potential routes to improving the performance.
 
-**We established the following baseline performance for some key pages of the site:**
+**We established the following baseline performance for some key pages of the Climate Change site:**
 
 | Page                                 | Lighthouse performance score |
 | ------------------------------------ | ---------------------------- |
