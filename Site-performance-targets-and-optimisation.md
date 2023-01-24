@@ -47,7 +47,7 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 
 4. Further explore possibilities for Server Side Rendering.
 
-5. Implement a site wide properties feature which should ensure smoother loading of some key UI elements like the site title and phase banner. 
+5. Implement a [site wide properties feature](../../issues/667) which should ensure smoother loading of some key UI elements like the site title and phase banner. 
 
 6. Split JS bundles where possible into smaller chunks that load JavaScript only when required. A notable library to target is Plotly.JS which is  particularly large at 1MB even when gzipped.
 
