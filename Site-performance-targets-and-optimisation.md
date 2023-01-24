@@ -33,11 +33,11 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 
 1. Further explore the causes of long server response times by:
 
-   - employing logging
+   - [employing logging](../../issues/684)
 
-   - experimenting with caching in NGINX or Volto
+   - experimenting with [caching in NGINX](../../issues/687) or Volto
 
-   - experimenting with higher resources for the pods in the cluster (potentially a RAM issue?)
+   - experimenting with [higher resources for the pods](../../issues/690) in the cluster (potentially a RAM issue?)
 
    - check whether unnecessary SPAQRL queries are being executed on each content request.
 
