@@ -84,3 +84,5 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 **Summary**
 
 In summary, the optimisations have led to greater improvements on the worst performing pages. For example the article the UK's climate is changing has increased from an originally poor score of 37 up to an acceptable 65. 
+
+There is still improvement needed however, as article pages are not yet performing above the 70 threshold expected.
