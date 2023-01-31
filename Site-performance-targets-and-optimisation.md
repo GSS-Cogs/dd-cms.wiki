@@ -33,11 +33,11 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 
 1. Further explore the causes of long server response times by:
 
-   - [employing logging](../../issues/684)
+   - [employing logging](../issues/684)
 
-   - experimenting with [caching in NGINX](../../issues/687) or Volto
+   - experimenting with [caching in NGINX](../issues/687) or Volto
 
-   - experimenting with [higher resources for the pods](../../issues/690) in the cluster (potentially a RAM issue?)
+   - experimenting with [higher resources for the pods](../issues/690) in the cluster (potentially a RAM issue?)
 
    - check whether unnecessary SPAQRL queries are being executed on each content request.
 
@@ -47,9 +47,9 @@ In October 2022 we carried out a [spike](https://app.zenhub.com/workspaces/cogs-
 
 4. Further explore possibilities for Server Side Rendering.
 
-5. Implement a [site wide properties feature](../../issues/667) which should ensure smoother loading of some key UI elements like the site title and phase banner. 
+5. Implement a [site wide properties feature](../issues/667) which should ensure smoother loading of some key UI elements like the site title and phase banner. 
 
-6. Split [JS bundles](../../issues/745) where possible into smaller chunks that load JavaScript only when required. A notable library to target is Plotly.JS which is  particularly large at 1MB even when gzipped.
+6. Split [JS bundles](../issues/745) where possible into smaller chunks that load JavaScript only when required. A notable library to target is Plotly.JS which is  particularly large at 1MB even when gzipped.
 
    
 
